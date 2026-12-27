@@ -75,7 +75,7 @@ export default function CollaborationsPage() {
                     <strong>{offer.price}</strong> <span>USD · one-time</span>
                   </>
                 ) : (
-                  <strong>Let&apos;s discuss</strong>
+                  <strong>Let’s talk</strong>
                 )}
               </p>
               <ul>
