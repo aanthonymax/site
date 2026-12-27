@@ -107,6 +107,10 @@ a:focus-visible {
   text-shadow: none;
 }
 
+.personal-logo:hover {
+  color: #b24e19 !important;
+}
+
 .page-content {
   padding-block: 28px 68px;
 }
