@@ -26,12 +26,21 @@ export const metadata: Metadata = {
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
     url: "/",
+    images: [
+      {
+        url: "/preview.png",
+        width: 1438,
+        height: 697,
+        alt: "Anthony Max's personal website",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
     creator: "@aanthonymax",
+    images: ["/preview.png"],
   },
   robots: {
     index: true,
