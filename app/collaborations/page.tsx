@@ -35,7 +35,7 @@ const offerings = [
     ],
   },
   {
-    name: "Custom collaboration",
+    name: "Custom",
     price: null,
     features: ["Suggest your own format or idea"],
   },
@@ -94,7 +94,9 @@ export default function CollaborationsPage() {
               <a
                 href={`mailto:aanthonymaxgithub@gmail.com?subject=${encodeURIComponent(`Collaboration: ${offer.name}`)}`}
               >
-                Ask about {offer.name.toLowerCase()}
+                {offer.price
+                  ? `Ask about ${offer.name.toLowerCase()}`
+                  : "Get in touch"}
               </a>
             </article>
           ))}
