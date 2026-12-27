@@ -37,10 +37,10 @@ export default function Page() {
           <h1>Hello, I&apos;m Anthony Max.</h1>
           <p className="lead">SE • TW • Fetch API enjoyer</p>
           <p>
-            I've been doing web development for about seven+ years. During this
-            time, I've worked on a large number of projects both outsourced and
-            in companies. I develop open source projects that I hope will help
-            you.
+            I&apos;ve been doing web development for about seven+ years. During
+            this time, I&apos;ve worked on a large number of projects both
+            outsourced and in companies. I develop open source projects that I
+            hope will help you.
           </p>
           <p>
             You can find my work on{" "}
